@@ -618,6 +618,7 @@
 "AgroCanal.br": 3,
 "AlphaChannel.br": 120,
 "AmazonSat.br": 4,
+"AnimalPlanet.br": 235,
 "ArarunaTV.br": 5,
 "AratuOn.br": 6,
 "AugeTV.br": 121,
@@ -670,6 +671,7 @@
 "ElementalChannel.br": 28,
 "ElyTV.br": 29,
 "FalaLitoral.br": 31,
+"FishTV.br": 236,
 "FonteTV.br": 32,
 "ForaTedioTV.br": 33,
 "Geekdot.br": 142,
@@ -789,6 +791,7 @@
 "TVERS.br": 110,
 "TVEmpire.br": 192,
 "TVEncontrodasAguas.br": 193,
+"TVEscola.br": 237,
 "TVEvangelizar.br": 194,
 "TVFronteira.br": 86,
 "TVFuturo.br": 195,
@@ -821,6 +824,7 @@
 "TVPetropolis.br": 97,
 "TVPlusPet.br": 107,
 "TVProfissao.br": 208,
+"TVRaTimBum.br": 238,
 "TVSaoRaimundo.br": 98,
 "TVSeries.br": 99,
 "TVShowFortaleza.br": 100,
@@ -842,6 +846,8 @@
 "TooncastBrasil.br": 219,
 "UMATV.br": 115,
 "UnisulTV.br": 116,
+"UrbanDocs.br": 239,
+"UrbanKids.br": 240,
 "VEJAPlusTV.br": 117,
 "VRTChannel.br": 213
 },
@@ -9973,6 +9979,7 @@
 "SVGTV.vc": 1
 },
 "VE": {
+"ANTV.ve": 71,
 "AS3SportTV.ve": 2,
 "AbejalesTV.ve": 43,
 "AguacateTV.ve": 1,

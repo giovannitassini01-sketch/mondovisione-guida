@@ -39,7 +39,9 @@
 "SkyNewsArabia.ae": 30,
 "SkyNewsArabiaVertical.ae": 31,
 "SpacetoonArabic.ae": 32,
-"WatarRadio.ae": 33
+"WatarRadio.ae": 33,
+"ZeeAflam.ae": 38,
+"ZeeAlwan.ae": 39
 },
 "AF": {
 "AMC.af": 9,
@@ -1329,6 +1331,7 @@
 "CGTNGlobalBiz.cn": 14,
 "CGTNRussian.cn": 15,
 "CGTNSpanish.cn": 16,
+"ChangshaNewsChannel.cn": 67,
 "ChinaTravel.cn": 17,
 "ChinaenVivo.cn": 63,
 "ChineMerveille.cn": 64,
@@ -1343,6 +1346,7 @@
 "HarbinMovieChannel.cn": 24,
 "HebeiTV.cn": 25,
 "HunanEconomyChannel.cn": 57,
+"HunanPoliticsLawChannel.cn": 68,
 "JiangsuPublicNewsChannel.cn": 26,
 "JiangxiChildrensChannel.cn": 43,
 "JiangxiCityChannel.cn": 44,

@@ -44,6 +44,7 @@
 "ZeeAlwan.ae": 39
 },
 "AF": {
+"11TV.af": 16,
 "AMC.af": 9,
 "BaharTV.af": 10,
 "DunyaNawTV.af": 1,
@@ -2958,6 +2959,7 @@
 "TraceAyiti.fr": 99,
 "TraceBrazuca.fr": 100,
 "TraceCaribbean.fr": 101,
+"TraceChristmas.fr": 201,
 "TraceGospel.fr": 102,
 "TraceIvoire.fr": 103,
 "TraceJama.fr": 104,
@@ -3481,6 +3483,7 @@
 "tvOne.id": 101
 },
 "IE": {
+"DublinCommunityTelevision.ie": 11,
 "F1Channel.ie": 2,
 "OireachtasTV.ie": 3,
 "OireachtasTVCommitteeRoom1.ie": 4,
@@ -4664,6 +4667,7 @@
 "CittacelesteTv.it": 451,
 "ClassCNBC.it": 828,
 "ClassTVModa.it": 883,
+"ClubTV.it": 698,
 "CompanyTV.it": 320,
 "Cremona1.it": 452,
 "CusanoItaliaTV.it": 321,
@@ -5168,8 +5172,11 @@
 },
 "KG": {
 "AlaToo24.kg": 1,
+"Balastan.kg": 4,
+"Madaniyat.kg": 5,
 "Music.kg": 2,
-"Sport.kg": 3
+"Sport.kg": 3,
+"UTRK.kg": 6
 },
 "KH": {
 "ARDBTV.kh": 1,
@@ -5785,6 +5792,7 @@
 "MNTV.mz": 1,
 "ReinoInfantil.mz": 2,
 "TVM.mz": 4,
+"TVMInternacional.mz": 8,
 "TVManaMocambique.mz": 3,
 "TVVitoria.mz": 5,
 "TelevisaoAcademica.mz": 6
@@ -6743,6 +6751,7 @@
 "MISATV.ro": 58,
 "MagicTV.ro": 54,
 "MediCOOLTV.ro": 55,
+"MedikaTV.ro": 205,
 "MetropolaTV.ro": 56,
 "Minimax.ro": 115,
 "Mireasa.ro": 57,
@@ -9814,6 +9823,7 @@
 "TheFirstTV.us": 1085,
 "TheGrioTV.us": 1501,
 "TheHillTV.us": 1455,
+"TheIndieBeatTelevision.us": 1613,
 "TheJamieOliverChannel.us": 1086,
 "TheJudgeJudyChannel.us": 1087,
 "TheLoop.us": 1088,
